@@ -4,13 +4,13 @@ tipo: cliente
 estado: activo
 clientes: [GyG-Barbers]
 tags: [barberia, whatsapp, supabase, make, bolt]
-actualizado: 2026-11-07
+actualizado: 2026-12-09
 ---
 
 # G&G Barber's
 
 > Barbería VIP en Narvarte Poniente (Anaxágoras 905, a una cuadra del metro Eugenia).
-> Apertura: **sábado 28 de noviembre de 2026**.
+> Apertura: **sábado 12 de diciembre de 2026** (se movió del 28 de noviembre).
 
 ## Datos del negocio
 

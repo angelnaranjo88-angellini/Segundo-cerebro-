@@ -6,7 +6,7 @@ plataforma: make
 id_escenario: 6914875
 clientes: [GyG-Barbers]
 tags: [whatsapp, agente-ia, supabase, citas]
-actualizado: 2026-11-07
+actualizado: 2026-12-09
 ---
 
 # Make · Asistente G&G Barbers (Dante)
@@ -41,6 +41,8 @@ El subescenario **6944004 "G&G herramienta citas (bot-api)"** arma el JSON, llam
 función, guarda cada petición en el data store **195258 "GG bot log"** y devuelve `tool_output`.
 
 ## Historial
+
+- 2026-12-09: apertura movida al sábado 12 de diciembre en las instrucciones; Dante invita a seguir IG y Facebook al confirmar cita y al despedirse.
 
 - 2026-11-07: tras ~8 intentos fallidos, quedó funcionando con el patrón de subescenario.
   Ver [[Herramientas-de-Agente-en-Make]] para la causa.

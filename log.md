@@ -10,6 +10,13 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-09] decision | G&G: apertura movida al 12 de diciembre
+
+La inauguración pasó del 28 de noviembre al **sábado 12 de diciembre de 2026**. Actualizadas las
+instrucciones de [[Make-GyG-Asistente-Dante]] (fecha, aclaración si citan el 28, invitación a
+seguir redes). Pendiente en Bolt: `FECHA_APERTURA` de `bot-api` seguía en 2026-11-28 (verificado:
+aceptaba citas el 10 de diciembre).
+
 ## [2026-11-14] decision | G&G: recordatorio de citas un día antes
 
 Plantilla de WhatsApp `recordatorio_cita` aprobada por Meta (validez 12 h). Escenario Make 7033720
