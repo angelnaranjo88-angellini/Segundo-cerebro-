@@ -49,6 +49,19 @@ Anuncios (todos con botón **Enviar mensaje de WhatsApp**):
 > WhatsApp vinculado). La validación final ocurre al publicar. El mensaje pre-llenado no se pudo configurar desde la API; se ajusta en
 > Ads Manager.
 
+## Resultados acumulados (corte 2026-12-09, campañas en pausa)
+
+| Anuncio | Gasto | Alcance | Conversaciones | $/conv. |
+|---|---|---|---|---|
+| No es una barbería más | $1,775.56 | 7,874 | 87 | $20.41 |
+| Tu lugar te espera | $685.50 | 2,862 | 26 | $26.37 |
+| No es un corte, es una experiencia | $122.39 | 869 | 1 | $122.39 |
+| Alcance · No es una barbería más | $640.74 | 85,808 | — | $7.47 / mil alcanzadas |
+
+Ganador claro: titular grande en mayúsculas + objeto del oficio (navaja) sobre negro.
+La inauguración se movió al **12 de diciembre de 2026**; los anuncios publicados dicen 28 de
+noviembre, así que no deben reactivarse sin cambiar texto e imagen.
+
 ## Capacidad estimada
 
 > [!warning] Inferencia sin verificar

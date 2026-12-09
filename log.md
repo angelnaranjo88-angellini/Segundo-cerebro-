@@ -10,6 +10,11 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-09] decision | G&G: nueva fecha de apertura 12-dic
+
+La inauguración pasó al 12 de diciembre. Campañas de noviembre en pausa; resultados en
+[[GG-Campanas-Inauguracion]]. Se prepara una imagen nueva para la campaña final.
+
 ## [2026-11-05] decision | Campañas G&G publicadas
 
 Publicadas las dos campañas de [[GG-Campanas-Inauguracion]] ($300/día, 5 km). Campañas ACTIVE;
