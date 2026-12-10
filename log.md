@@ -10,6 +10,13 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-10] decision | G&G: Dante invita a redes desde el saludo
+
+En la primera prueba Dante dio bien la fecha de apertura pero no mencionó las redes: solo estaban
+configuradas para la confirmación de cita, la despedida o si preguntaban por redes. Ahora también
+las invita (Instagram y Facebook) al final del primer saludo y cuando preguntan por la apertura.
+Memoria del agente reiniciada (`threadId` → `gyg6-`). Ver [[Make-GyG-Asistente-Dante]].
+
 ## [2026-12-09] decision | G&G: apertura movida al 12 de diciembre
 
 La inauguración pasó del 28 de noviembre al **sábado 12 de diciembre de 2026**. Actualizadas las
