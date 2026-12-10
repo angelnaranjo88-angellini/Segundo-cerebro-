@@ -62,7 +62,7 @@ Ganador claro: titular grande en mayúsculas + objeto del oficio (navaja) sobre 
 La inauguración se movió al **12 de diciembre de 2026**; los anuncios publicados dicen 28 de
 noviembre, así que no deben reactivarse sin cambiar texto e imagen.
 
-## Campaña apertura 12-dic (borrador, 2026-12-10)
+## Campaña apertura 12-dic (publicada 2026-12-10)
 
 | Campo | Valor |
 |---|---|

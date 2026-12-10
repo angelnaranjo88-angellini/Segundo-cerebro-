@@ -10,7 +10,7 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
-## [2026-12-10] decision | G&G: campaña de apertura 12-dic en borrador
+## [2026-12-10] decision | G&G: campaña de apertura 12-dic publicada
 
 Campaña de mensajes a WhatsApp, 8 km, $1,725 + IVA del 10 al 24-dic, 2 anuncios a color.
 Detalle en [[GG-Campanas-Inauguracion]].
