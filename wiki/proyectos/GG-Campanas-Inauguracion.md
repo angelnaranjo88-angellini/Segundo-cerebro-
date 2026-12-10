@@ -62,6 +62,18 @@ Ganador claro: titular grande en mayúsculas + objeto del oficio (navaja) sobre 
 La inauguración se movió al **12 de diciembre de 2026**; los anuncios publicados dicen 28 de
 noviembre, así que no deben reactivarse sin cambiar texto e imagen.
 
+## Campaña apertura 12-dic (borrador, 2026-12-10)
+
+| Campo | Valor |
+|---|---|
+| Campaña | `120260937966540112` "G&G \| Apertura 12 dic \| Mensajes WhatsApp \| 8 km" |
+| Conjunto | `120260937966850112`: radio **8 km**, hombres 20–50 como sugerencia, Advantage+ |
+| Presupuesto | Total **$1,725 MXN + IVA ≈ $2,000**, del 10 al 24-dic (fin 23:59) |
+| Anuncios | "La espera terminó 12·12" (`2415444029209933`) y "Tu lugar ya está listo" (`1067585746351476`), a color, feed 4:5 + Stories/Reels 9:16 |
+
+Pago con saldo prepagado (sin tarjeta). Imágenes en `vistas-previas/apertura-12-dic/`.
+La foto del local la limpió el cliente con ChatGPT; el retoque manual con OpenCV no dio calidad.
+
 ## Capacidad estimada
 
 > [!warning] Inferencia sin verificar
