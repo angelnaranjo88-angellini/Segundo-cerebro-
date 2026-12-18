@@ -3,7 +3,7 @@ titulo: Riesgos y deuda técnica
 tipo: sintesis
 estado: activo
 tags: [sintesis, riesgos, costos, errores]
-actualizado: 2026-09-05
+actualizado: 2026-12-18
 ---
 
 # Riesgos y deuda técnica
@@ -94,6 +94,24 @@ Es la deuda más barata de pagar y la más cara de ignorar: exportar los JSON a
 
 Ambas son consultas, no desarrollos. Son el siguiente contenido natural de este wiki.
 
+## 7. Riesgos nuevos con G&G Barber's (corte 2026-12-18)
+
+[[GG-Barbers]] entró al portafolio después del corte de este análisis; sus números no están
+en las tablas de arriba. Lo que añade:
+
+- **Caducidad de la conexión de Facebook** «G&G BArbers» (12108462): vence el **2027-01-02**
+  según Make (visto el 2026-12-12). Detiene a la vez la publicación por hoja (6885366) y la
+  publicación por foto ([[Make-GG-Foto-WhatsApp-FB-IG]]). Es el riesgo con fecha más próxima
+  de todo el portafolio.
+- **Llave de API en texto plano dentro de un blueprint**: el `bot-api` de las citas de G&G se
+  autentica con una llave escrita en un módulo de variable de Dante (6914875) y en el 6944004.
+  Cualquiera con acceso al escenario la lee, y viaja en cada exportación de blueprint (ojo con
+  la acción 1 de abajo: exportar a `fuentes-crudas/` metería el secreto al repo). Moverla a
+  una llave o conexión de Make.
+- **Dependencia de un servicio gratuito** (wsrv.nl) para normalizar las fotos de Instagram.
+- **Número de WhatsApp compartido** por clientes, agente y personal: cada escenario nuevo en
+  ese número cobra 1 operación por cada mensaje que recibe, aunque lo descarte.
+
 ## Orden recomendado
 
 | # | Acción | Esfuerzo | Por qué |
@@ -104,3 +122,5 @@ Ambas son consultas, no desarrollos. Son el siguiente contenido natural de este 
 | 4 | `getFreeBusyInformation` en Chavarría | Mínimo | Evita empalmar citas |
 | 5 | Decidir el criterio de persistencia | Medio | Desbloquea unificar los sondeos de Lefranm |
 | 6 | Cruzar gasto de Meta Ads con prospectos | Medio | Es la cifra que justifica tu trabajo |
+| 7 | Reautorizar la conexión de Facebook de G&G antes del 2027-01-02 | Mínimo | Si caduca, se apagan las dos vías de publicación de G&G |
+| 8 | Sacar la llave del `bot-api` de los blueprints de G&G | Bajo | Secreto expuesto; bloquea exportar esos blueprints con seguridad |

@@ -2,13 +2,13 @@
 titulo: Índice
 tipo: sintesis
 estado: activo
-actualizado: 2026-09-05
+actualizado: 2026-12-18
 ---
 
 # Índice
 
 > Catálogo de todas las páginas del wiki. Se actualiza en cada ingesta.
-> Corte de datos del portafolio: **2026-09-05**.
+> Corte de datos del portafolio: **2026-09-05**. G&G Barber's se añadió con corte **2026-12-18**.
 
 ## Empezar aquí
 
@@ -27,6 +27,7 @@ actualizado: 2026-09-05
 | [[Colegio-Maria-Chavarria-Vital]] | Bachillerato y universidad en Tláhuac; único cliente con Meta Ads | activo |
 | [[Lefranm-Cosmeticos]] | Cosmética profesional y estética en Iztapalapa; 90% del volumen | activo |
 | [[Sonrisas-Para-Todos-Nosotros]] | Clínica dental; solo landing, sin automatización | prototipo |
+| [[GG-Barbers]] | Barbería VIP en Narvarte; agente de citas + dos vías de contenido | activo |
 
 ## Proyectos
 
@@ -50,7 +51,8 @@ actualizado: 2026-09-05
 | [[Make-Lefranm-Seguimiento-Citas]] | 5747451 | 0% | ~1 695 |
 | [[Make-CUT-Seguimiento-Prospectos]] | 6055110 | 0.65% | ~595 |
 | [[Make-CUT-Creacion-de-Contenido-Sheets]] | 6077792 | **46.2%** | ~63 |
-| [[Escenarios-Inactivos]] | — | — | los 15 apagados |
+| [[Make-GG-Foto-WhatsApp-FB-IG]] | 7504994 | — (inactivo, falta webhook) | 0 |
+| [[Escenarios-Inactivos]] | — | — | los 15 apagados + 1 de prueba (G&G) |
 
 ## Conceptos
 
@@ -58,7 +60,7 @@ actualizado: 2026-09-05
 |---|---|
 | [[Agente-Conversacional-de-WhatsApp]] | El patrón central; 3 implementaciones vivas |
 | [[Seguimiento-por-Sondeo]] | 3 módulos cada 30 min; lo más confiable que tienes |
-| [[Pipeline-de-Contenido-Social]] | 6 generaciones en 10 meses; por qué sobrevivió la última |
+| [[Pipeline-de-Contenido-Social]] | 6 intentos en 10 meses + la generación 5 de G&G; por qué sobrevivió la cola |
 | [[Agendamiento-con-Google-Calendar]] | Calendar como base de datos de citas |
 | [[Persistencia-Airtable-vs-Data-Store]] | La contradicción arquitectónica sin resolver |
 | [[Stack-Tecnologico]] | Todo el inventario de herramientas |

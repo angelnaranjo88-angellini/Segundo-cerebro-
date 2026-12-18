@@ -3,7 +3,7 @@ titulo: Agente conversacional de WhatsApp
 tipo: concepto
 estado: activo
 tags: [patron, whatsapp, agente-ia, make]
-actualizado: 2026-09-05
+actualizado: 2026-12-18
 ---
 
 # Agente conversacional de WhatsApp
@@ -58,3 +58,9 @@ WhatsApp.** Ese es el hallazgo más accionable del wiki. Ver [[Riesgos-y-Deuda-T
 
 [[Seguimiento-por-Sondeo]] es su complemento obligatorio: el agente siembra, el sondeo cosecha.
 [[Correlacion-de-Proyectos]].
+
+**Cuarta implementación (2026-12)**: «Dante», el agente de [[GG-Barbers]] (6914875). Cambia
+dos cosas respecto a las tres de arriba: usa el módulo *Make AI Agent* con 6 herramientas en
+vez de extracciones encadenadas, y guarda las citas en un backend propio (Supabase vía
+`bot-api`) en vez de Calendar o Airtable. Sin página propia ni métricas todavía. Comparte
+número con [[Make-GG-Foto-WhatsApp-FB-IG]].

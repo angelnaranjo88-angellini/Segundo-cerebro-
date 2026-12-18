@@ -3,9 +3,9 @@ titulo: Escenarios inactivos de Make
 tipo: automatizacion
 estado: archivado
 plataforma: make
-clientes: [Colegio-Maria-Chavarria-Vital, Lefranm-Cosmeticos]
+clientes: [Colegio-Maria-Chavarria-Vital, Lefranm-Cosmeticos, GG-Barbers]
 tags: [deuda-tecnica, prototipos, limpieza]
-actualizado: 2026-09-05
+actualizado: 2026-12-18
 ---
 
 # Escenarios inactivos de Make
@@ -35,6 +35,25 @@ zona `us2.make.com`.
 | Reporte semanal de citas | 5037104 | 2026-05-12 | 0 | Resumen semanal por WhatsApp. **Nunca se retomó y no tiene sustituto.** |
 | Reutilizacion de contenido entre redes | 5037114 | 2026-05-12 | 0 | Duplicado casi exacto de "Publicacion multi-canal". |
 | Seguimiento post-cita (pedir reseña) | 5037100 | 2026-05-12 | 0 | Pedir reseña tras la cita. **Sin sustituto.** |
+
+## Actualización 2026-12-18
+
+**¿Dónde quedó el escenario que integraba Facebook e Instagram?** Es
+`Publicacion multi-canal (Instagram + Facebook)` (**5037110**), con su casi duplicado
+`Reutilizacion de contenido entre redes` (5037114). Sigue inactivo, con 0 ejecuciones.
+Flujo: WhatsApp → `getMedia` → `analyzeImages` → router → Instagram + Facebook → confirmación
+por WhatsApp. Tenía dos defectos que impedían usarlo tal cual:
+
+- Le pasaba a Instagram la URL de la foto de WhatsApp, que es privada (requiere token):
+  Instagram no la puede descargar.
+- Apuntaba a la página de Facebook y al prompt de otro negocio de pruebas.
+
+Su sucesor funcional es [[Make-GG-Foto-WhatsApp-FB-IG]] (7504994). Nuevo inactivo en el
+inventario:
+
+| Escenario | ID | Último edit | Ejec. | Por qué importa |
+|---|---|---|---|---|
+| ZZ-TEST G&G prompt foto (temporal) | 7419253 | 2026-12-18 | 5 | Banco de pruebas bajo demanda del prompt de G&G. Ya cumplió; se puede borrar. |
 
 ## Lo que dice este inventario
 

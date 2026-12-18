@@ -2,13 +2,44 @@
 titulo: Bitácora
 tipo: sintesis
 estado: activo
-actualizado: 2026-09-05
+actualizado: 2026-12-18
 ---
 
 # Bitácora
 
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
+
+## [2026-12-18] decision | G&G Barber's: foto por WhatsApp → IA → Facebook + Instagram
+
+Pedido: rescatar el escenario que integraba Facebook e Instagram y hacer uno para G&G Barber's
+en el que una foto de corte mandada por WhatsApp se convierta en una publicación optimizada
+para cada red.
+
+- **El escenario perdido** era `Publicacion multi-canal (Instagram + Facebook)` (5037110),
+  inactivo y con 0 ejecuciones; no habría publicado en Instagram porque le pasaba la URL
+  privada de WhatsApp. Documentado en [[Escenarios-Inactivos]].
+- **Creado** [[Make-GG-Foto-WhatsApp-FB-IG]] (7504994): lista blanca de remitentes → visión
+  IA con JSON estricto → Facebook (binario) → Instagram (URL del CDN de Facebook vía
+  wsrv.nl) → bitácora en el data store 226247 → confirmación al barbero. Manejadores de error
+  en todos los módulos externos.
+- **Probado** el prompt en un escenario bajo demanda (7419253, ya desactivado): 5 corridas,
+  la primera falló por pasar el esquema como texto; las demás bien. wsrv.nl respondió
+  `200 image/jpeg` desde Make.
+- **Queda inactivo**: la API de Make no crea webhooks de WhatsApp. Se guardó con un webhook
+  temporal sin uso de otra cuenta propia; falta cambiarlo por uno de la conexión de G&G y
+  agregar a los barberos a la lista blanca.
+- **No se tocó a Dante** (6914875). Su ruta «Audio, foto u otro» va a contestarle también al
+  barbero; se propuso excluir los números autorizados en ese filtro.
+
+Páginas nuevas: [[GG-Barbers]], [[Make-GG-Foto-WhatsApp-FB-IG]]. Actualizadas:
+[[Pipeline-de-Contenido-Social]] (generación 5 y 4b), [[Escenarios-Inactivos]],
+[[Riesgos-y-Deuda-Tecnica]] (sección 7 y acciones 7–8),
+[[Agente-Conversacional-de-WhatsApp]], [[index]].
+
+Pendiente de lint: 4 escenarios activos de G&G sin página propia (6914875, 6944004, 7033720,
+6885366). La llave del `bot-api` está en texto plano en dos blueprints de G&G y **no** se
+copió al wiki.
 
 ## [2026-09-05] lint | Primer chequeo de salud del wiki
 
