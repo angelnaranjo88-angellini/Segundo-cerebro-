@@ -10,6 +10,10 @@ actualizado: 2026-12-22
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-22] decision | Precios del flyer de G&G confirmados
+
+Los precios de [[GG-Flyer-Publicitario]] siguen vigentes; el diseño no cambia.
+
 ## [2026-12-22] decision | Flyer publicitario de G&G Barber’s, versión 1
 
 Diseñado el flyer de dos caras ([[GG-Flyer-Publicitario]]) con fotos reales, croquis, precios y

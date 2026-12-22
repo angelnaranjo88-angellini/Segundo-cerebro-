@@ -38,12 +38,13 @@ Versión 1 lista para revisión del cliente (2026-12-22). **No imprimir** hasta 
 - Sin fecha ni "gran apertura", para que no caduque. Rojos navideños del fondo apagados.
 - Logo vectorial (transparente) recuperado del artifact "Kit de marca G&G Barbers".
 - Croquis propio trazado sobre la captura de Google Maps, no la captura.
+- Precios confirmados como vigentes por Luis Angel (2026-12-22).
 
 ## Pendientes y riesgos
 
-- Confirmar precios: la lista usada tiene corte 2026-11-07.
 - Permiso de los dos clientes cuyo rostro aparece.
 - Probar los dos QR con un celular sobre una prueba impresa (por software sí se leen).
+- Revisar los nombres "Eje 5 Eugenia" y "Av. Cuauhtémoc" del croquis: la captura no los muestra.
 - Preguntar a la imprenta si necesita CMYK.
 - Decidir si habrá beneficio para quien presente el flyer; esta versión no promete nada.
 
