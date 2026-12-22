@@ -19,13 +19,22 @@ Instagram y el mapa la apoyan.
 
 ## Estado actual
 
-Versión 1 lista para revisión del cliente (2026-12-22). **No imprimir** hasta cerrar los pendientes.
+Cuatro propuestas listas para que el dueño elija (2026-12-22). **No imprimir** hasta cerrar los pendientes.
+
+| Opción | Frente | Para qué sirve mejor |
+|---|---|---|
+| A. El corte | Foto del corte, "No es una barbería más" | Uso general; frase ya probada en anuncios |
+| B. El letrero | Letrero iluminado, "El arte de verte bien, el lujo de sentirte único" | Imagen de marca; no depende de rostros |
+| C. Precio y QR al frente | Foto del corte, "Corte $350", QR de citas en el frente | Reparto en mano, decisión rápida |
+| D. La fachada | "Busca este toldo", foto de la entrada | Gente que pasa por la zona |
 
 ## Piezas
 
-- Archivos en `vistas-previas/flyer-gg/`: PDF para imprenta y PNG de frente y vuelta.
+- Archivos en `vistas-previas/flyer-gg/`: `Propuesta-A` a `D` (JPG) y
+  `Propuestas-Flyer-GG.pdf` para el dueño; `Flyer-GG-Opcion-X-Imprenta.pdf` para la imprenta.
 - Fuente editable en `vistas-previas/flyer-gg/fuente/`. Desde esa carpeta:
-  `python3 build.py && node pdf.js && python3 fin.py` (Playwright, pypdf, OpenCV y pdftoppm).
+  `python3 build.py && node pdf.js && python3 fin.py` hace la A; después
+  `python3 props.py && node pdf2.js && python3 fin2.py && node sheets.js` hace B, C, D y las láminas (Playwright, pypdf, OpenCV y pdftoppm).
 - Medida final 10.8 × 14 cm (un cuarto de carta), con 3 mm de rebase por lado. El PDF está en RGB.
 - QR de citas: `wa.me/525547862032` con el mensaje "Hola, vi su flyer y quiero agendar", para
   distinguir los chats que trajo el flyer. QR de Instagram: `@ggbarbers.mx`.
@@ -38,11 +47,14 @@ Versión 1 lista para revisión del cliente (2026-12-22). **No imprimir** hasta 
 - Sin fecha ni "gran apertura", para que no caduque. Rojos navideños del fondo apagados.
 - Logo vectorial (transparente) recuperado del artifact "Kit de marca G&G Barbers".
 - Croquis propio trazado sobre la captura de Google Maps, no la captura.
+- Permiso de las fotos: autorizado, según Luis Angel (2026-12-22).
 - Precios confirmados como vigentes por Luis Angel (2026-12-22).
 
 ## Pendientes y riesgos
 
-- Permiso de los dos clientes cuyo rostro aparece.
+- Elección del dueño entre A, B, C y D.
+- Si gana la C: pedir la foto original; la recibida da unos 154 ppp a tamaño de impresión.
+- Si gana la D: conviene repetir la foto sin adornos navideños (quedan luces y un arbolito).
 - Probar los dos QR con un celular sobre una prueba impresa (por software sí se leen).
 - Revisar los nombres "Eje 5 Eugenia" y "Av. Cuauhtémoc" del croquis: la captura no los muestra.
 - Preguntar a la imprenta si necesita CMYK.

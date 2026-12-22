@@ -10,6 +10,11 @@ actualizado: 2026-12-22
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-22] decision | Cuatro propuestas del flyer de G&G
+
+[[GG-Flyer-Publicitario]] tiene ahora opciones A, B, C y D para que el dueño elija. Permiso de
+fotos confirmado.
+
 ## [2026-12-22] decision | Precios del flyer de G&G confirmados
 
 Los precios de [[GG-Flyer-Publicitario]] siguen vigentes; el diseño no cambia.
