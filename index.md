@@ -2,7 +2,7 @@
 titulo: Índice
 tipo: sintesis
 estado: activo
-actualizado: 2026-09-05
+actualizado: 2026-12-22
 ---
 
 # Índice
@@ -38,6 +38,7 @@ actualizado: 2026-09-05
 | [[CUT-Captacion-de-Prospectos]] | Embudo Meta Ads → WhatsApp → Airtable → seguimiento | activo |
 | [[CUT-Contenido-Social]] | Publicación diaria automática en FB e IG | activo |
 | [[Landing-Sonrisas-Dental]] | Landing estática sin desplegar ni conectar | prototipo |
+| [[GG-Flyer-Publicitario]] | Flyer de dos caras con QR de citas y de Instagram para G&G Barber’s | activo |
 
 ## Automatizaciones
 
