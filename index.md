@@ -2,7 +2,7 @@
 titulo: Índice
 tipo: sintesis
 estado: activo
-actualizado: 2026-12-22
+actualizado: 2026-12-23
 ---
 
 # Índice

@@ -5,7 +5,7 @@ estado: activo
 clientes: [GG-Barbers]
 tags: [marca, flyer, impresos, qr, whatsapp, instagram]
 inicio: 2026-12-22
-actualizado: 2026-12-22
+actualizado: 2026-12-23
 ---
 
 # G&G Barber’s — flyer publicitario
@@ -41,6 +41,10 @@ Cuatro propuestas listas para que el dueño elija (2026-12-22). **No imprimir** 
 
 ## Decisiones tomadas
 
+- **Versión vigente: negra** (2026-12-23), a pedido de Luis Angel: fondo negro por los dos lados y
+  fotos y mapa difuminados, sin recuadros. Está en `vistas-previas/flyer-gg/negro/`; se genera con
+  `props3.py`, `pdf3.js`, `fin3.py` y `sheets3.js`. Las de fondo claro quedan como referencia.
+- Los QR conservan su cuadro blanco: invertidos, algunos celulares no los leen.
 - Titular "No es una barbería más": 87 de las 114 conversaciones de noviembre, a $20.41 cada una
   (corte 2026-12-09, página de campañas de G&G en su rama).
 - Una sola foto grande al frente; dos cortes chicos en la vuelta.
@@ -57,6 +61,7 @@ Cuatro propuestas listas para que el dueño elija (2026-12-22). **No imprimir** 
 - Si gana la D: conviene repetir la foto sin adornos navideños (quedan luces y un arbolito).
 - Probar los dos QR con un celular sobre una prueba impresa (por software sí se leen).
 - Revisar los nombres "Eje 5 Eugenia" y "Av. Cuauhtémoc" del croquis: la captura no los muestra.
+- Con tanto negro, pedir laminado mate y preguntar por el negro enriquecido, para evitar huellas y grises.
 - Preguntar a la imprenta si necesita CMYK.
 - Decidir si habrá beneficio para quien presente el flyer; esta versión no promete nada.
 

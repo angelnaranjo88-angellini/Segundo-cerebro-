@@ -2,13 +2,18 @@
 titulo: Bitácora
 tipo: sintesis
 estado: activo
-actualizado: 2026-12-22
+actualizado: 2026-12-23
 ---
 
 # Bitácora
 
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
+
+## [2026-12-23] decision | Flyer de G&G en fondo negro
+
+Las cuatro opciones de [[GG-Flyer-Publicitario]] pasan a negro por los dos lados, con fotos y mapa
+difuminados en el fondo.
 
 ## [2026-12-22] decision | Cuatro propuestas del flyer de G&G
 
