@@ -10,6 +10,10 @@ actualizado: 2026-12-23
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-23] decision | Fondo de mármol en la vuelta E del flyer de G&G
+
+La vuelta elegida en [[GG-Flyer-Publicitario]] pasa de negro liso a mármol negro.
+
 ## [2026-12-23] decision | Elegida la vuelta E del flyer de G&G
 
 Se agregan tinte de cabello ($300) y tinte de barba ($250) en [[GG-Flyer-Publicitario]]. Falta
