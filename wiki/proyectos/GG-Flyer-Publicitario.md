@@ -55,6 +55,9 @@ difuminadas; archivos en `vistas-previas/flyer-gg/logos/`:
 
 ## Decisiones tomadas
 
+- **Vuelta elegida: la de la opción E** (2026-12-23). Al cliente le gustó solo el reverso; el frente sigue
+  sin definir. Se agregaron tinte de cabello $300 y tinte de barba $250. Está en
+  `vistas-previas/flyer-gg/elegida/`; se genera con `run5.sh`.
 - **Versión vigente: negra** (2026-12-23), a pedido de Luis Angel: fondo negro por los dos lados y
   fotos y mapa difuminados, sin recuadros. Está en `vistas-previas/flyer-gg/negro/`; se genera con
   `props3.py`, `pdf3.js`, `fin3.py` y `sheets3.js`. Las de fondo claro quedan como referencia.
@@ -70,7 +73,7 @@ difuminadas; archivos en `vistas-previas/flyer-gg/logos/`:
 
 ## Pendientes y riesgos
 
-- Elección del dueño entre las ocho opciones (A a H).
+- Definir el frente que acompaña a la vuelta E, y el segundo cambio que pidió el cliente (falta saber cuál).
 - La F muestra a un barbero: confirmar que también dio permiso.
 - Si gana la C: pedir la foto original; la recibida da unos 154 ppp a tamaño de impresión.
 - Si gana la D: conviene repetir la foto sin adornos navideños (quedan luces y un arbolito).

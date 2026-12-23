@@ -10,6 +10,11 @@ actualizado: 2026-12-23
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-23] decision | Elegida la vuelta E del flyer de G&G
+
+Se agregan tinte de cabello ($300) y tinte de barba ($250) en [[GG-Flyer-Publicitario]]. Falta
+definir el frente.
+
 ## [2026-12-23] decision | Cuatro propuestas más del flyer de G&G con logos del kit
 
 Opciones E, F, G y H en [[GG-Flyer-Publicitario]], cada una construida sobre un logo del kit.
