@@ -10,6 +10,10 @@ actualizado: 2026-12-23
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-23] decision | Cuatro propuestas más del flyer de G&G con logos del kit
+
+Opciones E, F, G y H en [[GG-Flyer-Publicitario]], cada una construida sobre un logo del kit.
+
 ## [2026-12-23] decision | Flyer de G&G en fondo negro
 
 Las cuatro opciones de [[GG-Flyer-Publicitario]] pasan a negro por los dos lados, con fotos y mapa

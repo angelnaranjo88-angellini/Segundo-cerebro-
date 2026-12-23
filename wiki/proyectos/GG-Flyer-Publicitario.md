@@ -28,6 +28,20 @@ Cuatro propuestas listas para que el dueño elija (2026-12-22). **No imprimir** 
 | C. Precio y QR al frente | Foto del corte, "Corte $350", QR de citas en el frente | Reparto en mano, decisión rápida |
 | D. La fachada | "Busca este toldo", foto de la entrada | Gente que pasa por la zona |
 
+Segunda tanda, con logos del kit de marca como protagonistas (2026-12-23), en negro y con fotos
+difuminadas; archivos en `vistas-previas/flyer-gg/logos/`:
+
+| Opción | Logo del kit | Frente |
+|---|---|---|
+| E. El sello | P03 Sello de latón | Máquina en acción, "Corte y barba en la Narvarte" |
+| F. El monograma | P02 Monograma doble | Barbero trabajando, "No es una barbería más" |
+| G. El ticket de turno | P09 Ticket de turno | Corte terminado, "Aparta tu turno" |
+| H. El poste en el & | P06 Ampersand de poste | Perfil del corte, "Tu corte, a una cuadra del metro" |
+
+> [!warning] Logos en propuesta
+> P02, P03, P06 y P09 son propuestas del kit, no el logo oficial. Si gana una, el dueño debe
+> confirmar que acepta usar ese logo.
+
 ## Piezas
 
 - Archivos en `vistas-previas/flyer-gg/`: `Propuesta-A` a `D` (JPG) y
@@ -56,7 +70,8 @@ Cuatro propuestas listas para que el dueño elija (2026-12-22). **No imprimir** 
 
 ## Pendientes y riesgos
 
-- Elección del dueño entre A, B, C y D.
+- Elección del dueño entre las ocho opciones (A a H).
+- La F muestra a un barbero: confirmar que también dio permiso.
 - Si gana la C: pedir la foto original; la recibida da unos 154 ppp a tamaño de impresión.
 - Si gana la D: conviene repetir la foto sin adornos navideños (quedan luces y un arbolito).
 - Probar los dos QR con un celular sobre una prueba impresa (por software sí se leen).
