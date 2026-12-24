@@ -287,6 +287,8 @@ hoja. Ver [[Make-GG-Publicacion-Automatica]].
 
 > [!warning] Inferencia sin verificar
 > No se confirmó el horario del 24 y del 31 de diciembre: por eso N2 y N7 dicen "te decimos qué
-> horarios tenemos hoy" en vez de dar horas. Tampoco está confirmado que los clientes de N5 y N6
-> (cara visible) autorizaron su foto; se pidió a Angel confirmarlo antes del 28.
+> horarios tenemos hoy" en vez de dar horas.
+
+Consentimiento: Angel confirmó (2026-12-23) que los clientes de N5 y N6, con cara visible, dieron
+permiso para publicar su foto.
 
