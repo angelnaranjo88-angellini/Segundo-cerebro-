@@ -10,6 +10,14 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-23] decision | G&G Barber’s: publicaciones de Navidad y fin de año
+
+Angel mandó 7 fotos del local abierto. Se diseñaron N1–N7 con la tipografía de marca, se subieron a
+Drive ("G&G Barbers, navidad y fin de año") y se cargaron en la hoja (filas 66–72). N1 (invitación
+de Nochebuena) se publicó al momento; el resto sale del 24 al 31 dic. Antes, la revisión del 11 dic
+confirmó que el escenario no había fallado. Ver [[GG-Barbers-Lanzamiento-Redes]] y
+[[Make-GG-Publicacion-Automatica]].
+
 ## [2026-11-26] decision | G&G Barber’s: hoja corregida y Make reactivado
 
 Se cargaron las 17 publicaciones R01–R17 (inauguración el 12 de diciembre) en la hoja sobre las

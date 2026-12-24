@@ -38,7 +38,7 @@ actualizado: 2026-10-28
 | [[Asistente-Chavarria]] | Agente de inscripciones; el más eficiente por ejecución | activo |
 | [[CUT-Captacion-de-Prospectos]] | Embudo Meta Ads → WhatsApp → Airtable → seguimiento | activo |
 | [[CUT-Contenido-Social]] | Publicación diaria automática en FB e IG | activo |
-| [[GG-Barbers-Lanzamiento-Redes]] | Kit v0.4: V02 y V08 elegidos, portadas y toldo con caramelo; luego FB/IG y 6 posts | activo |
+| [[GG-Barbers-Lanzamiento-Redes]] | Kit, redes y calendario; inauguró el 12 dic; lote N1–N7 de Navidad y fin de año | activo |
 | [[Landing-Sonrisas-Dental]] | Landing estática sin desplegar ni conectar | prototipo |
 
 ## Automatizaciones

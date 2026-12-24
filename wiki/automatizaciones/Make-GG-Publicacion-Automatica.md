@@ -4,7 +4,7 @@ tipo: automatizacion
 estado: activo
 clientes: [GG-Barbers]
 tags: [make, google-sheets, facebook, instagram]
-actualizado: 2026-11-26
+actualizado: 2026-12-23
 ---
 
 # G&G Barbers · Publicación automática FB + IG
@@ -78,3 +78,14 @@ La R01 sale el 26 nov a las 18:00.
 
 **Ajuste (2026-11-26):** a petición de Angel, la R01 se publicó al momento (12:38, Facebook e
 Instagram) y R02–R17 quedaron todas a las **10:00** (incluida "Hoy abrimos" del 12 dic).
+
+## Lote de Navidad y fin de año (2026-12-23)
+
+- **Revisión 11 dic:** Angel vio el perfil detenido en "Faltan 3 días". No era falla: R15 y R16
+  estaban publicadas (hoja con IDs y la API de Instagram las listaba); la pestaña del navegador no
+  se había recargado. R17 salió el 12 dic a las 10:04.
+- **23 dic:** se agregaron las filas 66–72 (N1–N7) con un escenario temporal `makeAPICall`
+  (PUT a `Hoja 1!A66:J72`), borrado después. Se ejecutó el escenario a mano y **N1 salió a las
+  22:19** en Facebook e Instagram. El resto sale solo en su fecha (24, 25, 26, 28, 29 y 31 dic).
+- El escenario no se tocó: sigue activo, cada 15 min (corte 2026-12-23).
+

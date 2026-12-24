@@ -5,7 +5,7 @@ estado: activo
 clientes: [GG-Barbers]
 tags: [marca, facebook, instagram, canva, diseno]
 inicio: 2026-10-28
-actualizado: 2026-11-26
+actualizado: 2026-12-23
 ---
 
 # G&G Barber’s — lanzamiento en redes
@@ -262,3 +262,31 @@ una diaria del 26 nov al 12 dic**: https://claude.ai/artifact/3DUvEtf25ht1kXTMoc
 > [!warning] Pendiente
 > Las publicaciones ya publicadas (hasta ~49) y los flyers repartidos dicen 28 de noviembre. Revisar
 > también las bios de Facebook e Instagram.
+
+### Publicaciones de Navidad y fin de año (2026-12-23)
+
+Después de la inauguración (12 dic, la R17 salió a las 10:04) Angel mandó **7 fotos reales del local
+ya abierto** (letrero de acero G&G, silla con guirnalda, barberos trabajando, árbol con lata de
+G&G Essentials y dos cortes en video). Se montaron como **N1–N7** con el mismo sistema de marca:
+foto recortada a 1080×1350, degradado oscuro arriba/abajo, doble marco plata fino, antetítulo
+Libre Franklin, título Cinzel Bold con degradado plata, firma de tijeras + "G&G BARBER’S" y
+WhatsApp. Sin promociones.
+
+| N | Fecha (CDMX) | Pieza | Foto |
+|---|---|---|---|
+| N1 | 23 dic, publicada 22:19 | Invitación · Nochebuena con estilo | silla con guirnalda |
+| N2 | 24 dic 08:00 | Hoy es 24 · Aún estás a tiempo | degradado en nuca |
+| N3 | 25 dic 10:00 | Feliz Navidad | árbol + Essentials |
+| N4 | 26 dic 10:00 | Así se vive G&G | barberos trabajando |
+| N5 | 28 dic 10:00 | Cierra el año con estilo | corte de perfil (cliente) |
+| N6 | 29 dic 10:00 | Tu corte, a tu hora | barbero y cliente |
+| N7 | 31 dic 08:00 | Hoy es 31 · Estrena el año con estilo | letrero de acero |
+
+Imágenes en la subcarpeta pública de Drive "G&G Barbers, navidad y fin de año"; filas 66–72 de la
+hoja. Ver [[Make-GG-Publicacion-Automatica]].
+
+> [!warning] Inferencia sin verificar
+> No se confirmó el horario del 24 y del 31 de diciembre: por eso N2 y N7 dicen "te decimos qué
+> horarios tenemos hoy" en vez de dar horas. Tampoco está confirmado que los clientes de N5 y N6
+> (cara visible) autorizaron su foto; se pidió a Angel confirmarlo antes del 28.
+
