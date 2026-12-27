@@ -11,6 +11,62 @@ actualizado: 2026-12-27
 
 > ¿Qué videos de barbería funcionan y qué debería grabar [[GyG-Barbers]]?
 
+## Dirección vigente: transformaciones
+
+> [!warning] Decisión del 2026-12-27
+> La comedia queda **descartada** por no ir con la marca. Las secciones de abajo sobre comedia
+> (respuesta corta, ideas 1–5 y 9, guiones y plan) se conservan solo como antecedente.
+
+Referencias: [[Fuente-Busqueda-Videos-Barberia#Transformaciones comprobadas en TikTok]].
+
+Líneas de contenido: cambio de corte y barba, de largo a corto, ritual de navaja y toalla,
+la historia del cliente, y detalle del local.
+
+### Mensaje para el equipo
+
+```text
+¡Hola, equipo! 👋 ¿Cómo van?
+
+Quiero que las redes de G&G se muevan toda la semana y que se vea el trabajazo que hacen. Como yo solo voy los viernes, necesito su ayuda para tener material de los demás días. Es rápido y con el celular basta 📱
+
+*La idea: cambios de look, antes y después* 💈
+Les paso unos ejemplos:
+
+1️⃣ Cambio de corte y barba
+https://www.tiktok.com/@nguyensteadycutting/video/7478738601128267051
+
+2️⃣ De cabello largo a corto
+https://www.tiktok.com/@nguyensteadycutting/video/7482434089853717802
+
+3️⃣ Cambio de look clásico, peinado de lado
+https://www.tiktok.com/@cam_barber/video/7360104284723203371
+
+4️⃣ Barba con navaja, con el sonido real
+https://www.tiktok.com/@old.barber50/video/7540737124031532318
+
+*Lo que necesito: mínimo 1 cliente al día* 🙌
+✅ ANTES: video de 5 segundos, de frente y de lado
+✅ DURANTE: 2 o 3 clips de 5 a 10 segundos (máquina, tijera, navaja o toalla caliente)
+✅ DESPUÉS: video de 10 segundos girando la silla, y su reacción en el espejo
+✅ 2 fotos del resultado: frente y lado
+
+Si hay mucha gente, con el antes y el después me salvan 😅
+
+*Tips para que se vea bien:*
+• Celular en vertical y lente limpio
+• Antes y después en el mismo lugar y con la misma luz
+• Fondo y estación ordenados
+• Sin filtros ni textos, yo lo edito
+
+Antes de grabar, pregúntenle al cliente: "¿Te podemos grabar para las redes de la barbería?" Si dice que no, no hay problema. Si es menor de edad, el permiso lo da su mamá, papá o tutor.
+
+Mándenme todo aquí el mismo día, de preferencia como *documento* para que no pierda calidad, con el servicio y el nombre del barbero. Yo edito, escribo los textos y programo las publicaciones 🚀
+
+Los viernes que voy grabamos lo más elaborado. Si tienen un cliente que quiera un cambio fuerte, ¡agéndenlo en viernes! 🔥
+
+¿Quién se anima a mandarme el primero? 💪
+```
+
 ## Respuesta corta
 
 En la muestra en español gana la **comedia sobre la relación cliente–barbero**, no el corte bonito.

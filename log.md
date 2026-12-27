@@ -10,6 +10,11 @@ actualizado: 2026-12-27
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-27] decision | G&G: transformaciones en lugar de comedia
+
+→ [[Estudio-Videos-Virales-Barberia]], [[GyG-Barbers]]. La comedia no va con la marca y los enlaces
+de Facebook no abrieron. Diez referencias nuevas comprobadas en TikTok y mensaje para el equipo.
+
 ## [2026-12-27] sintesis | Estudio de videos virales de barbería
 
 → [[Estudio-Videos-Virales-Barberia]]. En la muestra en español gana la comedia cliente–barbero.

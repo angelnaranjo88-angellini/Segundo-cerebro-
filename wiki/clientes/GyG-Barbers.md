@@ -15,6 +15,12 @@ actualizado: 2026-12-27
 Posicionamiento: experiencia VIP, con cita, sin filas ni prisas. Corte $350, barba desde $150
 (precios publicados el 2026-11-24). Línea propia de productos: G&G Essentials.
 
+## Operación de redes
+
+El dueño de este wiki está contratado para hacer crecer la barbería y llevar sus redes. Asiste
+solo los viernes; el resto de la semana el equipo debe mandar fotos y clips. Tono: premium,
+centrado en transformaciones; sin comedia.
+
 ## Canales
 
 - Instagram: `ggbarbers.mx` · Facebook: página "G&G Barber's"

@@ -12,10 +12,31 @@ actualizado: 2026-12-27
 
 > [!warning] Alcance de los datos
 > Las cifras son las que mostraba el buscador al indexar cada página. No se abrieron ni se
-> vieron los videos: Facebook, TikTok y YouTube están bloqueados en el entorno. No es un ranking
+> vieron los videos: al hacer la primera búsqueda, Facebook, TikTok y YouTube estaban bloqueados en el entorno. No es un ranking
 > exhaustivo, y pueden haber cambiado.
 
+## Transformaciones comprobadas en TikTok
+
+Existencia, vistas y duración leídas en la propia plataforma el 2026-12-27. La descripción sale
+del texto de cada publicación; no se vio la imagen.
+
+| Video | Vistas | Duración |
+|---|---|---|
+| [Corte y barba, cambio total](https://www.tiktok.com/@nguyensteadycutting/video/7478738601128267051) | 101.9M | 19 s |
+| [Cambio a flequillo con textura](https://www.tiktok.com/@nguyensteadycutting/video/7351844024484891946) | 31.2M | 55 s |
+| [Se corta el cabello después de 5 años](https://www.tiktok.com/@grant_thebarber3g/video/7564923597286804749) | 8.6M | 68 s |
+| [Raya de lado moderna](https://www.tiktok.com/@cam_barber/video/7360104284723203371) | 7.1M | 62 s |
+| [De largo a corto](https://www.tiktok.com/@nguyensteadycutting/video/7482434089853717802) | 4.3M | 20 s |
+| [Navaja y barba con sonido real](https://www.tiktok.com/@old.barber50/video/7540737124031532318) | 4.3M | 66 s |
+| [Corte moderno, en español](https://www.tiktok.com/@3ndrisbarbers/video/7508386561730284856) | 4.0M | 117 s |
+| [Regreso con textura](https://www.tiktok.com/@nguyensteadycutting/video/7623088922406505742) | 3.8M | 18 s |
+| [Taper fade, en español](https://www.tiktok.com/@gianmarco.barbero/video/7454396086501772549) | 2.6M | 27 s |
+| [Visita a una barbería de Tijuana](https://www.tiktok.com/@rodrigokerek/video/7457647666789485830) | 841K | 108 s |
+
 ## Videos con enlace directo
+
+> [!warning] Enlaces reportados como no disponibles
+> El 2026-12-27 el encargado de redes avisó que estos enlaces de Facebook no se veían.
 
 | Video | Vistas | Compartidos | Comentarios |
 |---|---|---|---|
