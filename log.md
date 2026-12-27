@@ -2,13 +2,23 @@
 titulo: Bitácora
 tipo: sintesis
 estado: activo
-actualizado: 2026-09-05
+actualizado: 2026-12-27
 ---
 
 # Bitácora
 
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
+
+## [2026-12-27] sintesis | Estudio de videos virales de barbería
+
+→ [[Estudio-Videos-Virales-Barberia]]. En la muestra en español gana la comedia cliente–barbero.
+Doce ideas, dos guiones y plan de 4 semanas para [[GyG-Barbers]], que aún no publica video.
+
+## [2026-12-27] ingesta | Búsqueda de videos de barbería y cuenta de Meta de G&G
+
+→ [[Fuente-Busqueda-Videos-Barberia]], [[GyG-Barbers]]. Cifras tomadas del buscador; los videos
+no se pudieron abrir desde el entorno.
 
 ## [2026-09-05] lint | Primer chequeo de salud del wiki
 

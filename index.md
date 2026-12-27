@@ -2,7 +2,7 @@
 titulo: Índice
 tipo: sintesis
 estado: activo
-actualizado: 2026-09-05
+actualizado: 2026-12-27
 ---
 
 # Índice
@@ -17,6 +17,7 @@ actualizado: 2026-09-05
 | [[Correlacion-de-Proyectos]] | ¿Qué comparten de verdad mis proyectos? |
 | [[Patrones-Reutilizables]] | ¿Qué ya construí dos veces y debería estandarizar o vender? |
 | [[Riesgos-y-Deuda-Tecnica]] | ¿Dónde se va el dinero y qué se está rompiendo? |
+| [[Estudio-Videos-Virales-Barberia]] | ¿Qué videos de barbería funcionan y qué grabar en G&G? |
 | [[CLAUDE]] | Las reglas del wiki. Leer antes de escribir. |
 | [[log]] | Cómo creció esto. |
 
@@ -24,7 +25,8 @@ actualizado: 2026-09-05
 
 | Página | Una línea | Estado |
 |---|---|---|
-| [[Colegio-Maria-Chavarria-Vital]] | Bachillerato y universidad en Tláhuac; único cliente con Meta Ads | activo |
+| [[Colegio-Maria-Chavarria-Vital]] | Bachillerato y universidad en Tláhuac; cliente con Meta Ads | activo |
+| [[GyG-Barbers]] | Barbería premium en Narvarte; Meta Ads activos, sin video propio | activo |
 | [[Lefranm-Cosmeticos]] | Cosmética profesional y estética en Iztapalapa; 90% del volumen | activo |
 | [[Sonrisas-Para-Todos-Nosotros]] | Clínica dental; solo landing, sin automatización | prototipo |
 
@@ -71,6 +73,7 @@ actualizado: 2026-09-05
 | [[Fuente-Inventario-Make]] | API de Make, 22 escenarios | 2026-09-05 |
 | [[Fuente-Catalogo-Lefranm]] | PDF en Drive, ~52 SKUs | 2026-09-05 |
 | [[Fuente-Hoja-CUT-Fotos]] | Hoja de Google, cola de publicación | 2026-09-05 |
+| [[Fuente-Busqueda-Videos-Barberia]] | Búsqueda web y cuenta de Meta | 2026-12-27 |
 
 ## Consultas en vivo
 
