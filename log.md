@@ -10,6 +10,13 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-30] decision | G&G Barber’s: nuevo estilo cálido para publicaciones
+
+Al dueño le dijeron que todo se veía gris y sin vida. Se probaron tres estilos con color y se eligió
+"Madera cálida" (foto cálida y saturada, etiqueta madera, logo como marca de agua sin fondo, línea
+de caramelo rojo/blanco/azul, WhatsApp resaltado). La N7 del 31 dic se rehízo con el estilo nuevo.
+N1–N6 se publicaron en su fecha. Ver [[GG-Barbers-Lanzamiento-Redes]].
+
 ## [2026-12-23] decision | G&G Barber’s: publicaciones de Navidad y fin de año
 
 Angel mandó 7 fotos del local abierto. Se diseñaron N1–N7 con la tipografía de marca, se subieron a

@@ -5,7 +5,7 @@ estado: activo
 clientes: [GG-Barbers]
 tags: [marca, facebook, instagram, canva, diseno]
 inicio: 2026-10-28
-actualizado: 2026-12-23
+actualizado: 2026-12-30
 ---
 
 # G&G Barber’s — lanzamiento en redes
@@ -291,4 +291,28 @@ hoja. Ver [[Make-GG-Publicacion-Automatica]].
 
 Consentimiento: Angel confirmó (2026-12-23) que los clientes de N5 y N6, con cara visible, dieron
 permiso para publicar su foto.
+
+### Nuevo estilo de publicaciones: "Madera cálida" (2026-12-30)
+
+Al dueño le comentaron que las publicaciones se veían **muy grises y sin vida**. Se probaron tres
+estilos con color (A madera cálida, B barbería clásica rojo/blanco/azul, C impacto con letra
+gruesa) y Angel eligió **A con elementos de los otros**. Reglas del estilo nuevo:
+
+- **Foto:** tonos cálidos, saturación alta (+45 %), sombras levantadas, más nitidez. Se ve la madera,
+  las luces y el color del local; nada de velo oscuro sobre toda la imagen.
+- **Texto:** abajo a la izquierda. Título Cinzel Bold blanco, subtítulo Libre Franklin crema.
+- **Etiqueta** arriba a la izquierda en color madera (`#D9A05B`), con letra oscura.
+- **Logo como marca de agua** arriba a la derecha: "G&G / BARBER’S" + tijeras en blanco
+  semitransparente, **sin fondo** (el sello redondo blanco del estilo B no gustó).
+- **Línea de caramelo** (rayas rojo/blanco/azul marino) bajo el título, en lugar de la regla plata.
+- **Pie:** tijeras + dirección en color madera y WhatsApp en etiqueta crema.
+
+Reemplaza al estilo plata/gris de R01–R17 y N1–N6. La N7 (31 dic) se rehízo con este estilo
+(`N7-calido.jpg`, fila 72 de la hoja). Desde el 1 de enero: **una publicación diaria a las 10:00**
+con las fotos que mande Angel. Script: `estiloA2.js` + `grade.py` (scratchpad, no en el repo).
+
+> [!warning] Contradicción con el kit
+> El kit original define una paleta sin dorado ni color (negro, grafito, plata, hueso). Este estilo
+> añade madera, rojo y azul marino para redes. Decidir si el kit se actualiza o si el color queda
+> solo para publicaciones.
 
