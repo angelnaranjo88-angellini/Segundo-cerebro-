@@ -355,6 +355,6 @@ pantalla con WhatsApp y dirección.
 - El escenario de Make **solo publica fotos**. El Reel lo sube Angel a mano, eligiendo la música en
   Instagram.
 
-> [!warning] Pendiente
-> Confirmar el permiso del cliente del facial (se le ve la cara).
+**Permiso confirmado (2026-12-30):** Angel confirmó que los clientes del facial dieron permiso
+de salir en el video.
 
