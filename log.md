@@ -10,6 +10,12 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-30] decision | G&G Barber’s: Reel del recorrido programado para el 3 de enero
+
+Se le puso música a 90 BPM al video editado por Angel, sincronizada con sus cortes. Se programó un
+escenario de Make de una sola ejecución para el 3 de enero a las 18:00 (Reel en IG y FB). Aviso: la
+conexión de Facebook aparece "por vencer". Ver [[GG-Barbers-Lanzamiento-Redes]].
+
 ## [2026-12-30] decision | G&G Barber’s: primer Reel, facial
 
 Se editaron dos videos del facial en un Reel de 25 s con el estilo cálido. Se entrega sin música,

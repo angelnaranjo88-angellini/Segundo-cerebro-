@@ -367,3 +367,31 @@ pantalla con WhatsApp y dirección.
 **Permiso confirmado (2026-12-30):** Angel confirmó que tiene el permiso de **todos** los
 clientes que aparecen, incluidos los del Reel del facial y los de E2, E4 y E6.
 
+### Segundo Reel: recorrido por la barbería (2026-12-30)
+
+Angel mandó un video ya editado: 57 s, 1080×1920, sin audio. Muestra la fachada, la recepción, los
+productos, cortes y el cierre con el logo. Los cortes van en múltiplos de 0.67 s, o sea a 90 BPM.
+
+- **Música:** pista hip-hop instrumental generada en Higgsfield (ElevenLabs Music, 36 s,
+  5.24 créditos, lo que dejó el saldo en unos 0.4).
+  - Medida a **90.00 BPM**: el bombo cae en los tiempos 1 y 3 y la caja en 2 y 4.
+  - Se alineó el primer tiempo con el segundo 0 del video.
+  - Para cubrir los 57 s se repitieron 9 compases, con el empalme en el segundo 26.67, que coincide
+    con un corte del video.
+  - El final de la canción coincide con la pantalla de cierre.
+- **Programado** con el escenario de Make 7659552, "G&G · Reel recorrido (programado 3 ene
+  18:00)":
+  - se ejecuta una sola vez el **2027-01-03 a las 18:00 (CDMX)**;
+  - publica como Reel en Instagram (también en el feed) y en Facebook;
+  - el video está en el CDN de Higgsfield;
+  - después de esa fecha se puede borrar.
+
+> [!warning] Conexión de Facebook "por vencer"
+> Al 2026-12-30, Make marca la conexión 12108462 "G&G BArbers" como `expiring`. De ella dependen el
+> escenario fijo 6885366 y el Reel programado. Hay que reautorizarla en Make (Connections →
+> Reauthorize) antes de que venza. La fecha exacta no se pudo consultar desde aquí.
+
+> [!note] Primera subida dañada
+> El primer intento de subir este video llegó corrupto: 69 MB casi todos en `0xFF`, sin `ftyp` ni
+> `moov`. El reenvío llegó bien.
+
