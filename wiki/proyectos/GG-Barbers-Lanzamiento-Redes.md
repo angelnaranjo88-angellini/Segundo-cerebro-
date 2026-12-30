@@ -316,3 +316,17 @@ con las fotos que mande Angel. Script: `estiloA2.js` + `grade.py` (scratchpad, n
 > añade madera, rojo y azul marino para redes. Decidir si el kit se actualiza o si el color queda
 > solo para publicaciones.
 
+### Lote de enero con el estilo cálido (2026-12-30)
+
+Seis fotos nuevas de cortes terminados y del servicio de vapor, editadas con el estilo "Madera
+cálida" como **E1–E6**, una diaria a las 10:00 del 1 al 6 de enero de 2027 (filas 73–78 de la
+hoja, subcarpeta de Drive "G&G Barbers, enero 2027"): empieza el año relajado (vapor), limpio de
+perfil, perfecto desde atrás, el clásico que no falla (taper fade), la nuca también importa y un
+corte de rey (Día de Reyes). En la foto del vapor se bajó la saturación para que la piel no se viera
+naranja.
+
+> [!warning] Pendiente
+> Confirmar el permiso de los clientes de E2, E4 y E6 (se les ve la cara). Angel también tiene
+> **videos** para editar con el mismo estilo; falta decidir si la música la pone él en Instagram o se
+> genera aquí.
+

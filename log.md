@@ -10,6 +10,11 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-30] decision | G&G Barber’s: lote de enero E1–E6
+
+Seis fotos nuevas editadas con el estilo cálido y cargadas en la hoja (filas 73–78), una diaria a
+las 10:00 del 1 al 6 de enero. Ver [[GG-Barbers-Lanzamiento-Redes]].
+
 ## [2026-12-30] decision | G&G Barber’s: nuevo estilo cálido para publicaciones
 
 Al dueño le dijeron que todo se veía gris y sin vida. Se probaron tres estilos con color y se eligió
