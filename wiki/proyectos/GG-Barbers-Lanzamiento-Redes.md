@@ -333,3 +333,7 @@ naranja.
 **Ajuste (2026-12-30):** Angel pidió bajar un poco la calidez. Se rehicieron N7 y E1–E6 (versiones
 `-v2` en Drive, filas 72–78 actualizadas): rojo ×1.03, azul ×0.96, saturación ×1.35.
 
+**Títulos cambiados (2026-12-30):** a petición de Angel, N7 dice "Empieza el año con estilo" (no
+"Estrena"), E3 pasó de "Perfecto desde atrás" a "Impecable en cada ángulo" y E5 de "La nuca también
+importa" a "Listo para lucirlo". Versiones `-v3` en Drive; filas 72, 75 y 77 actualizadas.
+
