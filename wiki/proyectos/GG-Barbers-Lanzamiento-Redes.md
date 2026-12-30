@@ -386,10 +386,10 @@ productos, cortes y el cierre con el logo. Los cortes van en múltiplos de 0.67 
   - el video está en el CDN de Higgsfield;
   - después de esa fecha se puede borrar.
 
-> [!warning] Conexión de Facebook "por vencer"
-> Al 2026-12-30, Make marca la conexión 12108462 "G&G BArbers" como `expiring`. De ella dependen el
-> escenario fijo 6885366 y el Reel programado. Hay que reautorizarla en Make (Connections →
-> Reauthorize) antes de que venza. La fecha exacta no se pudo consultar desde aquí.
+> [!note] Conexión de Facebook renovada (2026-12-30)
+> Make marcaba la conexión 12108462 "G&G BArbers" como `expiring`. Angel la reautorizó el mismo
+> día y quedó en `ok`, tanto en el escenario 6885366 como en el 7659552. Hay que vigilarla: los
+> tokens de Meta caducan periódicamente.
 
 > [!note] Primera subida dañada
 > El primer intento de subir este video llegó corrupto: 69 MB casi todos en `0xFF`, sin `ftyp` ni
