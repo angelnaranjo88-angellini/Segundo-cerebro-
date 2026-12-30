@@ -10,6 +10,11 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-30] decision | G&G Barber’s: "Madera cálida" queda como estilo oficial de redes
+
+Angel lo fijó como estilo para todo lo que vaya a redes y pidió bajar un poco la calidez. Se ajustó
+la corrección de color y se rehicieron N7 y E1–E6. Ficha: [[GG-Estilo-Redes-Madera-Calida]].
+
 ## [2026-12-30] decision | G&G Barber’s: lote de enero E1–E6
 
 Seis fotos nuevas editadas con el estilo cálido y cargadas en la hoja (filas 73–78), una diaria a

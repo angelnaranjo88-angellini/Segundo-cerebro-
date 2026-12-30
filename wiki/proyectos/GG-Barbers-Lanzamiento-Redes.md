@@ -307,7 +307,7 @@ gruesa) y Angel eligió **A con elementos de los otros**. Reglas del estilo nuev
 - **Línea de caramelo** (rayas rojo/blanco/azul marino) bajo el título, en lugar de la regla plata.
 - **Pie:** tijeras + dirección en color madera y WhatsApp en etiqueta crema.
 
-Reemplaza al estilo plata/gris de R01–R17 y N1–N6. La N7 (31 dic) se rehízo con este estilo
+Reemplaza al estilo plata/gris de R01–R17 y N1–N6. **Es el estilo oficial para todo lo que vaya a redes**; ficha completa en [[GG-Estilo-Redes-Madera-Calida]]. La N7 (31 dic) se rehízo con este estilo
 (`N7-calido.jpg`, fila 72 de la hoja). Desde el 1 de enero: **una publicación diaria a las 10:00**
 con las fotos que mande Angel. Script: `estiloA2.js` + `grade.py` (scratchpad, no en el repo).
 
@@ -329,4 +329,7 @@ naranja.
 > Confirmar el permiso de los clientes de E2, E4 y E6 (se les ve la cara). Angel también tiene
 > **videos** para editar con el mismo estilo; falta decidir si la música la pone él en Instagram o se
 > genera aquí.
+
+**Ajuste (2026-12-30):** Angel pidió bajar un poco la calidez. Se rehicieron N7 y E1–E6 (versiones
+`-v2` en Drive, filas 72–78 actualizadas): rojo ×1.03, azul ×0.96, saturación ×1.35.
 

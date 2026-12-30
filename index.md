@@ -62,6 +62,7 @@ actualizado: 2026-10-28
 | [[Agente-Conversacional-de-WhatsApp]] | El patrón central; 3 implementaciones vivas |
 | [[Seguimiento-por-Sondeo]] | 3 módulos cada 30 min; lo más confiable que tienes |
 | [[Pipeline-de-Contenido-Social]] | 6 generaciones en 10 meses; por qué sobrevivió la última |
+| [[GG-Estilo-Redes-Madera-Calida]] | Estilo oficial de redes de G&G: foto cálida, etiqueta madera, logo marca de agua |
 | [[Agendamiento-con-Google-Calendar]] | Calendar como base de datos de citas |
 | [[Persistencia-Airtable-vs-Data-Store]] | La contradicción arquitectónica sin resolver |
 | [[Stack-Tecnologico]] | Todo el inventario de herramientas |
