@@ -325,10 +325,9 @@ perfil, perfecto desde atrás, el clásico que no falla (taper fade), la nuca ta
 corte de rey (Día de Reyes). En la foto del vapor se bajó la saturación para que la piel no se viera
 naranja.
 
-> [!warning] Pendiente
-> Confirmar el permiso de los clientes de E2, E4 y E6 (se les ve la cara). Angel también tiene
-> **videos** para editar con el mismo estilo; falta decidir si la música la pone él en Instagram o se
-> genera aquí.
+> [!note] Resuelto (2026-12-30)
+> Angel confirmó el permiso de todos los clientes. Los videos se editaron como Reel; ver la sección
+> del Reel del facial.
 
 **Ajuste (2026-12-30):** Angel pidió bajar un poco la calidez. Se rehicieron N7 y E1–E6 (versiones
 `-v2` en Drive, filas 72–78 actualizadas): rojo ×1.03, azul ×0.96, saturación ×1.35.
@@ -352,9 +351,19 @@ pantalla con WhatsApp y dirección.
   - texto de la publicación.
 - Las versiones de Drive van comprimidas (~6 MB), porque el conector solo acepta archivos de hasta
   unos 7 MB. Las de máxima calidad (~23 MB) se entregaron por el chat.
-- El escenario de Make **solo publica fotos**. El Reel lo sube Angel a mano, eligiendo la música en
-  Instagram.
+- **Publicado el 2026-12-30 a las 14:05 (CDMX)** en Instagram, como Reel compartido también en el
+  feed, y en Facebook, como Reel de la página.
+  - Se publicó con un escenario temporal de Make (`instagram-business:CreateAReelPost` +
+    `facebook-pages:uploadAReel`) y luego se borró.
+  - La música es una pista instrumental generada en Higgsfield (ElevenLabs Music, 4.36 créditos),
+    mezclada con el audio original bajo.
+  - Instagram **no puede descargar videos de Google Drive**, así que el video se alojó en el CDN
+    público de Higgsfield.
+  - Para eso se añadieron al entorno los hosts `d8j0ntlcm91z4.cloudfront.net` y
+    `upload.higgsfield.ai`.
+- El escenario fijo 6885366 sigue publicando **solo fotos**. Los Reels futuros se publican con
+  este mismo procedimiento.
 
-**Permiso confirmado (2026-12-30):** Angel confirmó que los clientes del facial dieron permiso
-de salir en el video.
+**Permiso confirmado (2026-12-30):** Angel confirmó que tiene el permiso de **todos** los
+clientes que aparecen, incluidos los del Reel del facial y los de E2, E4 y E6.
 
