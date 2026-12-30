@@ -10,6 +10,11 @@ actualizado: 2026-09-05
 > Registro cronológico, lo más nuevo arriba. Append-only: no se edita el pasado.
 > Prefijos: `ingesta` · `sintesis` · `lint` · `decision`.
 
+## [2026-12-30] decision | G&G Barber’s: primer Reel, facial
+
+Se editaron dos videos del facial en un Reel de 25 s con el estilo cálido. Se entrega sin música,
+para que Angel la elija en Instagram, y no pasa por Make. Ver [[GG-Barbers-Lanzamiento-Redes]].
+
 ## [2026-12-30] decision | G&G Barber’s: "Madera cálida" queda como estilo oficial de redes
 
 Angel lo fijó como estilo para todo lo que vaya a redes y pidió bajar un poco la calidez. Se ajustó

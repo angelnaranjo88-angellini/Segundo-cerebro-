@@ -337,3 +337,24 @@ naranja.
 "Estrena"), E3 pasó de "Perfecto desde atrás" a "Impecable en cada ángulo" y E5 de "La nuca también
 importa" a "Listo para lucirlo". Versiones `-v3` en Drive; filas 72, 75 y 77 actualizadas.
 
+### Primer Reel: "El facial también importa" (2026-12-30)
+
+Dos videos verticales del servicio de facial (vapor + espátula ultrasónica) editados en un Reel de
+25 s con el estilo [[GG-Estilo-Redes-Madera-Calida]]. La corrección de color se hizo con ffmpeg
+(`eq` + `colorbalance`). El video lleva los textos y el logo como marca de agua, y termina en una
+pantalla con WhatsApp y dirección.
+
+- **Mensaje:** el facial también importa, y se recomienda uno cada 15 días.
+- **Entregables** en la carpeta de Drive "G&G Barbers, videos":
+  - versión sin audio, para ponerle música en Instagram;
+  - versión con el audio original;
+  - portada;
+  - texto de la publicación.
+- Las versiones de Drive van comprimidas (~6 MB), porque el conector solo acepta archivos de hasta
+  unos 7 MB. Las de máxima calidad (~23 MB) se entregaron por el chat.
+- El escenario de Make **solo publica fotos**. El Reel lo sube Angel a mano, eligiendo la música en
+  Instagram.
+
+> [!warning] Pendiente
+> Confirmar el permiso del cliente del facial (se le ve la cara).
+
